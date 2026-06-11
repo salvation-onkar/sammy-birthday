@@ -1,5 +1,5 @@
-const BIRTHDAY_MONTH = 6; // June (1-based)
-const BIRTHDAY_DAY = 21;
+const BIRTHDAY_MONTH = 4; // April (1-based)
+const BIRTHDAY_DAY = 15;
 const JAKARTA_TZ = "Asia/Jakarta";
 
 const MS_SEC = 1000;
